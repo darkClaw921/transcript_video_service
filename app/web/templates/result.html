@@ -1,0 +1,418 @@
+{% extends "base.html" %}
+
+{% macro render_ts(ts) -%}
+<button type="button" class="ts-link" data-ts="{{ ts }}">{{ ts }}</button>
+{%- endmacro %}
+
+{% block title %}{{ analysis.title }} — Video Transcript Summary{% endblock %}
+
+{% block head %}
+<style>
+    #player {
+        width: 100%;
+        max-height: 480px;
+        aspect-ratio: 16 / 9;
+        background: #000;
+        border-radius: var(--radius-sm);
+        margin-bottom: 1.5rem;
+        display: block;
+    }
+
+    .ts-link {
+        background: none;
+        border: none;
+        padding: 0.15rem 0.35rem;
+        color: var(--accent-hover);
+        font-family: 'SF Mono', 'Fira Code', monospace;
+        font-size: 0.85rem;
+        cursor: pointer;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: background var(--transition), color var(--transition);
+        line-height: 1.2;
+    }
+
+    .ts-link:hover,
+    .ts-link:focus {
+        text-decoration: underline;
+        color: var(--text-primary);
+        background: var(--accent-soft);
+        outline: none;
+    }
+
+    .result-header {
+        margin-bottom: 2rem;
+    }
+
+    .result-header h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 0.35rem;
+        letter-spacing: -0.02em;
+    }
+
+    .result-header .duration {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+    }
+
+    .section {
+        margin-bottom: 1.75rem;
+    }
+
+    .section-title {
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--text-muted);
+        margin-bottom: 0.75rem;
+    }
+
+    .summary-text {
+        color: var(--text-secondary);
+        line-height: 1.7;
+        font-size: 0.95rem;
+    }
+
+    .key-points {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .key-points li {
+        background: var(--bg-card);
+        padding: 0.75rem 1rem;
+        border-radius: var(--radius-sm);
+        font-size: 0.92rem;
+        display: flex;
+        gap: 0.6rem;
+        align-items: flex-start;
+    }
+
+    .key-points li::before {
+        content: '';
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        background: var(--accent);
+        border-radius: 50%;
+        flex-shrink: 0;
+        margin-top: 0.55rem;
+    }
+
+    /* Speaker moments table */
+    .moments-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        font-size: 0.9rem;
+    }
+
+    .moments-table th {
+        text-align: left;
+        padding: 0.6rem 1rem;
+        color: var(--text-muted);
+        font-weight: 500;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .moments-table td {
+        padding: 0.75rem 1rem;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+    }
+
+    .moments-table tr:last-child td {
+        border-bottom: none;
+    }
+
+    .moments-table .timestamp {
+        color: var(--accent-hover);
+        font-family: 'SF Mono', 'Fira Code', monospace;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    .moments-table .speaker {
+        font-weight: 500;
+        white-space: nowrap;
+    }
+
+    .moments-table .text {
+        color: var(--text-secondary);
+    }
+
+    /* Action items */
+    .action-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+    }
+
+    .action-item {
+        background: var(--bg-card);
+        border-radius: var(--radius-sm);
+        padding: 1rem 1.15rem;
+        border-left: 3px solid var(--accent);
+    }
+
+    .action-item .action-desc {
+        font-size: 0.92rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .action-meta {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .action-meta span {
+        font-size: 0.8rem;
+        color: var(--text-muted);
+    }
+
+    .action-meta .assignee {
+        color: var(--accent-hover);
+    }
+
+    .action-meta .deadline {
+        color: var(--warning);
+    }
+
+    /* Usage stats */
+    .usage-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 0.75rem;
+    }
+
+    .usage-stat {
+        background: var(--bg-card);
+        border-radius: var(--radius-sm);
+        padding: 0.85rem 1rem;
+        text-align: center;
+    }
+
+    .usage-stat .stat-value {
+        font-size: 1.1rem;
+        font-weight: 600;
+        font-family: 'SF Mono', 'Fira Code', monospace;
+        color: var(--accent-hover);
+    }
+
+    .usage-stat .stat-label {
+        font-size: 0.72rem;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin-top: 0.25rem;
+    }
+
+    /* Back button area */
+    .actions-bar {
+        margin-top: 2rem;
+        display: flex;
+        gap: 0.75rem;
+        justify-content: center;
+    }
+
+    .empty-state {
+        color: var(--text-muted);
+        font-style: italic;
+        font-size: 0.88rem;
+    }
+
+    @media (max-width: 640px) {
+        .moments-table, .moments-table thead, .moments-table tbody,
+        .moments-table th, .moments-table td, .moments-table tr {
+            display: block;
+        }
+
+        .moments-table thead {
+            display: none;
+        }
+
+        .moments-table tr {
+            background: var(--bg-card);
+            border-radius: var(--radius-sm);
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .moments-table td {
+            padding: 0.15rem 0;
+            border-bottom: none;
+        }
+
+        .moments-table td::before {
+            font-weight: 500;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-right: 0.5rem;
+        }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <video id="player" controls preload="metadata" src="/videos/{{ video_id }}">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="result-header">
+        <h2>{{ analysis.title }}</h2>
+        {% if analysis.duration_estimate %}
+        <div class="duration">Duration: {{ analysis.duration_estimate }}</div>
+        {% endif %}
+    </div>
+
+    <div class="section">
+        <div class="section-title">Summary</div>
+        <p class="summary-text">{{ analysis.summary }}</p>
+    </div>
+
+    {% if analysis.key_points %}
+    <div class="section">
+        <div class="section-title">Key Points</div>
+        <ul class="key-points">
+            {% for point in analysis.key_points %}
+            <li>
+                <div class="kp-body">
+                    {% if point.timestamp %}{{ render_ts(point.timestamp) }} {% endif %}{{ point.text }}
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+
+    {% if analysis.speaker_moments %}
+    <div class="section">
+        <div class="section-title">Speaker Moments</div>
+        <table class="moments-table">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Speaker</th>
+                    <th>Summary</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for moment in analysis.speaker_moments %}
+                <tr>
+                    <td class="timestamp">{{ render_ts(moment.timestamp) }}</td>
+                    <td class="speaker">{{ moment.speaker }}</td>
+                    <td class="text">{{ moment.text }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+
+    {% if analysis.action_items %}
+    <div class="section">
+        <div class="section-title">Action Items</div>
+        <div class="action-list">
+            {% for item in analysis.action_items %}
+            <div class="action-item">
+                <div class="action-desc">{{ item.description }}</div>
+                <div class="action-meta">
+                    {% if item.timestamp %}
+                    <span class="ts">{{ render_ts(item.timestamp) }}</span>
+                    {% endif %}
+                    {% if item.assignee %}
+                    <span class="assignee">&#9654; {{ item.assignee }}</span>
+                    {% endif %}
+                    {% if item.deadline %}
+                    <span class="deadline">&#128197; {{ item.deadline }}</span>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    {% if usage %}
+    <div class="section">
+        <div class="section-title">Usage & Cost</div>
+        <div class="usage-grid">
+            <div class="usage-stat">
+                <div class="stat-value">{{ "{:,}".format(usage.prompt_tokens) }}</div>
+                <div class="stat-label">Prompt tokens</div>
+            </div>
+            <div class="usage-stat">
+                <div class="stat-value">{{ "{:,}".format(usage.completion_tokens) }}</div>
+                <div class="stat-label">Completion tokens</div>
+            </div>
+            <div class="usage-stat">
+                <div class="stat-value">{{ "{:,}".format(usage.total_tokens) }}</div>
+                <div class="stat-label">Total tokens</div>
+            </div>
+            {% if usage.cost_usd is not none %}
+            <div class="usage-stat">
+                <div class="stat-value">${{ "%.6f"|format(usage.cost_usd) }}</div>
+                <div class="stat-label">Total cost</div>
+            </div>
+            {% endif %}
+            {% if usage.tokens_per_minute is not none %}
+            <div class="usage-stat">
+                <div class="stat-value">{{ "{:,.0f}".format(usage.tokens_per_minute) }}</div>
+                <div class="stat-label">Tokens / min</div>
+            </div>
+            {% endif %}
+            {% if usage.cost_per_minute_usd is not none %}
+            <div class="usage-stat">
+                <div class="stat-value">${{ "%.6f"|format(usage.cost_per_minute_usd) }}</div>
+                <div class="stat-label">Cost / min</div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+</div>
+
+<div class="actions-bar">
+    <a href="/" class="btn btn-primary">Analyze Another Video</a>
+    <a href="/download/{{ video_id }}" class="btn btn-secondary" download>Скачать HTML-отчёт</a>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    (function () {
+        function parseTs(s) {
+            const p = String(s).split(":").map(Number);
+            if (p.length === 3) return p[0] * 3600 + p[1] * 60 + p[2];
+            if (p.length === 2) return p[0] * 60 + p[1];
+            return Number(s);
+        }
+
+        const player = document.getElementById("player");
+        document.querySelectorAll(".ts-link").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                if (!player) return;
+                const secs = parseTs(btn.dataset.ts);
+                if (Number.isFinite(secs)) {
+                    player.currentTime = secs;
+                    const playPromise = player.play();
+                    if (playPromise && typeof playPromise.catch === "function") {
+                        playPromise.catch(function () { /* autoplay blocked — ignore */ });
+                    }
+                }
+                player.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+        });
+    })();
+</script>
+{% endblock %}

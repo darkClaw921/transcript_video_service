@@ -1,0 +1,3654 @@
+{
+  "generatedAt": "2026-04-14T15:49:03.843Z",
+  "dependencies": [
+    {
+      "from": "app/analyzer.py",
+      "to": "asyncio.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "base64.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "json.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "math.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "mimetypes.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "re.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "tempfile.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "collections/abc.py",
+      "type": "import",
+      "toElement": "Callable"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "pathlib.py",
+      "type": "import",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "httpx.py",
+      "type": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/config.py",
+      "type": "import",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "ChunkInfo"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "UsageStats"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "VideoAnalysis"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/prompts.py",
+      "type": "import",
+      "toElement": "("
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "extends",
+      "fromElement": "AnalysisError",
+      "toElement": "Exception"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "extends",
+      "fromElement": "FileTooLargeError",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "extends",
+      "fromElement": "APIError",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "import"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "FileTooLargeError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_noop_progress",
+      "toElement": "_noop_progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_format_seconds",
+      "toElement": "_format_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_format_seconds",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_format_seconds",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_format_seconds",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "_parse_time_to_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "time_str.split"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "len"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "float"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "len"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "float"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_parse_time_to_seconds",
+      "toElement": "float"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_get_mime_type",
+      "toElement": "_get_mime_type"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_get_mime_type",
+      "toElement": "mimetypes.guess_type"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_get_mime_type",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_get_mime_type",
+      "toElement": "file_path.suffix.lower"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_get_mime_type",
+      "toElement": "mime_map.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_get_mime_type",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "_extract_json"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "text.strip"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "json.loads"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "re.search"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "match.group"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "strip"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "json.loads"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "json.JSONDecoder"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "raw_decode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "isinstance"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "stripped.find"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "json.JSONDecoder"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "raw_decode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "isinstance"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_extract_json",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_get_video_duration"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "asyncio.create_subprocess_exec"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "proc.communicate"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "json.loads"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "stdout.decode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "float"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_trim_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "ffmpeg"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "tempfile.NamedTemporaryFile"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "tmp.close"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "asyncio.create_subprocess_exec"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "proc.communicate"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.unlink"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "stderr.decode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.exists"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.stat"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.unlink"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_compress_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "tempfile.NamedTemporaryFile"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "tmp.close"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_get_video_duration"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "int"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "max"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "min"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "min"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "asyncio.create_subprocess_exec"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "proc.communicate"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.unlink"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "stderr.decode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.exists"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.stat"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "out_path.unlink"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_split_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "of"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_get_video_duration"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "math.ceil"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "range"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "min"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_format_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_format_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_trim_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "chunks.append"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_call_openrouter"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "httpx.Timeout"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "httpx.AsyncClient"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "client.post"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "type"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "error"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "type"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "error"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "error"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "response.json"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "choice.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "choice.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "lower"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "env"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_extract_json"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "response_data.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "usage.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "len"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "len"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "response_data.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_analyze_single"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "file"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "Returns"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "actual_path.stat"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_compress_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "actual_path.stat"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "actual_path.read_bytes"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "base64.b64encode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "decode"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_get_mime_type"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_call_openrouter"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "VideoAnalysis.model_validate"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "compressed_path.exists"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "compressed_path.unlink"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_merge_analyses"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "zip"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "chunks_data.append"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "analysis.model_dump"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "json.dumps"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "MERGE_USER_PROMPT.format"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "len"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_call_openrouter"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "VideoAnalysis.model_validate"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "fromElement": "_calc_usage",
+      "toElement": "_calc_usage"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "sum"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "u.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "sum"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "u.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "sum"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "u.get"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "or"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "round"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "round"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "UsageStats"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "round"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "analyze_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "trimming"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "trimming"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_trim_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_parse_time_to_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_parse_time_to_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_get_video_duration"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_analyze_single"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_calc_usage"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "math.ceil"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_parse_time_to_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_split_video"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "len"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "enumerate"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_format_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_format_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "ChunkInfo"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "chunk_infos.append"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "CHUNK_USER_PROMPT.format"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_format_seconds"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_analyze_single"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "chunk_analyses.append"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "usage_dicts.append"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_merge_analyses"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "usage_dicts.append"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "_calc_usage"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "progress"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "trimmed_path.exists"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "trimmed_path.unlink"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "p.exists"
+    },
+    {
+      "from": "app/analyzer.py",
+      "to": "app/analyzer.py",
+      "type": "call",
+      "toElement": "p.unlink"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "tempfile.py",
+      "type": "import"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "pathlib.py",
+      "type": "import",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "APIRouter"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "Form"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "UploadFile"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "APIError"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "FileTooLargeError"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "analyze_video"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/config.py",
+      "type": "import",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "APIRouter"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "router.get"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "health_check"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "router.post"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "analyze"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "Form"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "time"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "Form"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "time"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "file"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "suffix.lower"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "join"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "sorted"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "tempfile.NamedTemporaryFile"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "file.read"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "len"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "tmp.write"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "analyze_video"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "tmp_path.exists"
+    },
+    {
+      "from": "app/api/routes.py",
+      "to": "app/api/routes.py",
+      "type": "call",
+      "toElement": "tmp_path.unlink"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "asyncio.py",
+      "type": "import"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "pathlib.py",
+      "type": "import",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "typer.py",
+      "type": "import"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "rich/console.py",
+      "type": "import",
+      "toElement": "Console"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "rich/panel.py",
+      "type": "import",
+      "toElement": "Panel"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "rich/progress.py",
+      "type": "import",
+      "toElement": "("
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "rich/table.py",
+      "type": "import",
+      "toElement": "Table"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "AnalysisError"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "analyze_video"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "VideoAnalysis"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "import"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "typer.Typer"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "Console"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "Console"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "_render_analysis"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "Panel"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "Panel"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "enumerate"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "Table"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "Table"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "enumerate"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "str"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_analysis",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "_render_usage"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "Table"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_column"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "table.add_row"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "Panel"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "_render_usage",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "app.command"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "analyze"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "typer.Argument"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "typer.Option"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "typer.Option"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "analyze"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "typer.Option"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "analyze",
+      "toElement": "analyze"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "file.suffix.lower"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "error_console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "join"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "sorted"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "typer.Exit"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "or"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "error_console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "typer.Exit"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "file.stat"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "Progress"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "SpinnerColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "TextColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "BarColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "TextColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "TextColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "TimeElapsedColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "TextColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "TimeRemainingColumn"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "on_progress"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "progress.update"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "progress.add_task"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "asyncio.run"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "analyze_video"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "error_console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "typer.Exit"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "error_console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "typer.Exit"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "console.print"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "result.model_dump_json"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "_render_analysis"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "fromElement": "on_progress",
+      "toElement": "_render_usage"
+    },
+    {
+      "from": "app/cli/commands.py",
+      "to": "app/cli/commands.py",
+      "type": "call",
+      "toElement": "app"
+    },
+    {
+      "from": "app/config.py",
+      "to": "functools.py",
+      "type": "import",
+      "toElement": "lru_cache"
+    },
+    {
+      "from": "app/config.py",
+      "to": "pydantic_settings.py",
+      "type": "import",
+      "toElement": "BaseSettings"
+    },
+    {
+      "from": "app/config.py",
+      "to": "pydantic_settings.py",
+      "type": "import",
+      "toElement": "SettingsConfigDict"
+    },
+    {
+      "from": "app/config.py",
+      "to": "app/config.py",
+      "type": "extends",
+      "fromElement": "Settings",
+      "toElement": "BaseSettings"
+    },
+    {
+      "from": "app/config.py",
+      "to": "app/config.py",
+      "type": "call",
+      "toElement": "Settings"
+    },
+    {
+      "from": "app/config.py",
+      "to": "app/config.py",
+      "type": "call",
+      "toElement": "SettingsConfigDict"
+    },
+    {
+      "from": "app/config.py",
+      "to": "app/config.py",
+      "type": "call",
+      "fromElement": "get_settings",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/config.py",
+      "to": "app/config.py",
+      "type": "call",
+      "fromElement": "get_settings",
+      "toElement": "instance"
+    },
+    {
+      "from": "app/config.py",
+      "to": "app/config.py",
+      "type": "call",
+      "fromElement": "get_settings",
+      "toElement": "Settings"
+    },
+    {
+      "from": "app/main.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "FastAPI"
+    },
+    {
+      "from": "app/main.py",
+      "to": "fastapi/middleware/cors.py",
+      "type": "import",
+      "toElement": "CORSMiddleware"
+    },
+    {
+      "from": "app/main.py",
+      "to": "fastapi/templating.py",
+      "type": "import",
+      "toElement": "Jinja2Templates"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/api/routes.py",
+      "type": "import",
+      "toElement": "router"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/web/routes.py",
+      "type": "import",
+      "toElement": "router"
+    },
+    {
+      "from": "app/main.py",
+      "to": "uvicorn.py",
+      "type": "import"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "FastAPI"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "app.add_middleware"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "UI"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "Jinja2Templates"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "app.include_router"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "app.include_router"
+    },
+    {
+      "from": "app/main.py",
+      "to": "app/main.py",
+      "type": "call",
+      "toElement": "uvicorn.run"
+    },
+    {
+      "from": "app/models.py",
+      "to": "pydantic.py",
+      "type": "import",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "pydantic.py",
+      "type": "import",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "pydantic.py",
+      "type": "import",
+      "toElement": "model_validator"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "KeyPoint",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "SpeakerMoment",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "ActionItem",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "VideoAnalysis",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "ChunkInfo",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "UsageStats",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "extends",
+      "fromElement": "AnalysisResult",
+      "toElement": "BaseModel"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "KeyPoint"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "SpeakerMoment"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "video"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "ActionItem"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "VideoAnalysis"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "toElement": "model_validator"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "_coerce_key_points"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "isinstance"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "values.get"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "isinstance"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "isinstance"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "ChunkInfo"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "number"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "chunk"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "UsageStats"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "tokens"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/models.py",
+      "to": "app/models.py",
+      "type": "call",
+      "fromElement": "_coerce_key_points",
+      "toElement": "Field"
+    },
+    {
+      "from": "app/prompts.py",
+      "to": "app/prompts.py",
+      "type": "call",
+      "toElement": "key_points"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "__future__.py",
+      "type": "import",
+      "toElement": "annotations"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "shutil.py",
+      "type": "import"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "tempfile.py",
+      "type": "import"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "time.py",
+      "type": "import"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "uuid.py",
+      "type": "import"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "pathlib.py",
+      "type": "import",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/models.py",
+      "type": "import",
+      "toElement": "AnalysisResult"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "toElement": "directory"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "toElement": "requests"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "toElement": "tempfile.gettempdir"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_video",
+      "toElement": "save_video"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_video",
+      "toElement": "UUID"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_video",
+      "toElement": "cleanup_old"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_video",
+      "toElement": "VIDEO_DIR.mkdir"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_video",
+      "toElement": "uuid.uuid4"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_video",
+      "toElement": "shutil.copyfile"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "get_video_path",
+      "toElement": "get_video_path"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "get_video_path",
+      "toElement": "VIDEO_DIR.exists"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "get_video_path",
+      "toElement": "VIDEO_DIR.glob"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "get_video_path",
+      "toElement": "candidate.suffix.lower"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "_analysis_path",
+      "toElement": "_analysis_path"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_analysis",
+      "toElement": "save_analysis"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_analysis",
+      "toElement": "VIDEO_DIR.mkdir"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_analysis",
+      "toElement": "_analysis_path"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_analysis",
+      "toElement": "write_text"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "save_analysis",
+      "toElement": "result.model_dump_json"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "load_analysis",
+      "toElement": "load_analysis"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "load_analysis",
+      "toElement": "caller"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "load_analysis",
+      "toElement": "_analysis_path"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "load_analysis",
+      "toElement": "path.exists"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "load_analysis",
+      "toElement": "AnalysisResult.model_validate_json"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "load_analysis",
+      "toElement": "path.read_text"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "cleanup_old"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "failures"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "VIDEO_DIR.exists"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "time.time"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "list"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "VIDEO_DIR.iterdir"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "entry.is_file"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "entry.stat"
+    },
+    {
+      "from": "app/storage.py",
+      "to": "app/storage.py",
+      "type": "call",
+      "fromElement": "cleanup_old",
+      "toElement": "entry.unlink"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "__future__.py",
+      "type": "import",
+      "toElement": "annotations"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "base64.py",
+      "type": "import"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "tempfile.py",
+      "type": "import"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "pathlib.py",
+      "type": "import",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "APIRouter"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "Form"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "Request"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi.py",
+      "type": "import",
+      "toElement": "UploadFile"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi/responses.py",
+      "type": "import",
+      "toElement": "FileResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi/responses.py",
+      "type": "import",
+      "toElement": "HTMLResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi/responses.py",
+      "type": "import",
+      "toElement": "RedirectResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi/responses.py",
+      "type": "import",
+      "toElement": "Response"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "fastapi/templating.py",
+      "type": "import",
+      "toElement": "Jinja2Templates"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app.py",
+      "type": "import",
+      "toElement": "storage"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/analyzer.py",
+      "type": "import",
+      "toElement": "("
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/config.py",
+      "type": "import",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "import"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "APIRouter"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "Jinja2Templates"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "router.get"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "index"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "router.post"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "analyze"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "Form"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "Form"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "suffix.lower"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "join"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "sorted"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "get_settings"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "tempfile.NamedTemporaryFile"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "Path"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "file.read"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "len"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "tmp.write"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "start_time.strip"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "end_time.strip"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "analyze_video"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "storage.save_video"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "storage.save_analysis"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "RedirectResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "str"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "tmp_path.exists"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "tmp_path.unlink"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "router.get"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "result"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "error"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "storage.load_analysis"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.TemplateResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "router.get"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "serve_video"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "storage.get_video_path"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "_get_mime_type"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "FileResponse"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "router.get"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "download"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "report"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "storage.load_analysis"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "storage.get_video_path"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "HTTPException"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "_get_mime_type"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "path.read_bytes"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "base64.b64encode"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "decode"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "templates.get_template"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "render"
+    },
+    {
+      "from": "app/web/routes.py",
+      "to": "app/web/routes.py",
+      "type": "call",
+      "toElement": "Response"
+    }
+  ]
+}

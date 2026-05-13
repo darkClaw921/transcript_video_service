@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ analysis.title }} — Отчёт анализа видео</title>
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #334155;
+            --bg-hover: #475569;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #6366f1;
+            --accent-hover: #818cf8;
+            --accent-soft: rgba(99, 102, 241, 0.15);
+            --border: #334155;
+            --success: #22c55e;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --danger-soft: rgba(239, 68, 68, 0.12);
+            --radius: 12px;
+            --radius-sm: 8px;
+            --shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+            --transition: 0.2s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        header .logo {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        header h1 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        main {
+            flex: 1;
+            max-width: 900px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+        }
+
+        .card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.75rem;
+            box-shadow: var(--shadow);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.25rem;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--border);
+        }
+
+        #player {
+            width: 100%;
+            max-height: 480px;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            border-radius: var(--radius-sm);
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .ts-link {
+            background: none;
+            border: none;
+            padding: 0.15rem 0.35rem;
+            color: var(--accent-hover);
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            font-size: 0.85rem;
+            cursor: pointer;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background var(--transition), color var(--transition);
+            line-height: 1.2;
+        }
+
+        .ts-link:hover,
+        .ts-link:focus {
+            text-decoration: underline;
+            color: var(--text-primary);
+            background: var(--accent-soft);
+            outline: none;
+        }
+
+        .result-header {
+            margin-bottom: 2rem;
+        }
+
+        .result-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            letter-spacing: -0.02em;
+        }
+
+        .result-header .duration {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .section {
+            margin-bottom: 1.75rem;
+        }
+
+        .section-title {
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .summary-text {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .key-points {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .key-points li {
+            background: var(--bg-card);
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.92rem;
+            display: flex;
+            gap: 0.6rem;
+            align-items: flex-start;
+        }
+
+        .key-points li::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 0.55rem;
+        }
+
+        .moments-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-size: 0.9rem;
+        }
+
+        .moments-table th {
+            text-align: left;
+            padding: 0.6rem 1rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .moments-table td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        .moments-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .moments-table .timestamp {
+            color: var(--accent-hover);
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            font-size: 0.85rem;
+            white-space: nowrap;
+        }
+
+        .moments-table .speaker {
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .moments-table .text {
+            color: var(--text-secondary);
+        }
+
+        .action-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .action-item {
+            background: var(--bg-card);
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.15rem;
+            border-left: 3px solid var(--accent);
+        }
+
+        .action-item .action-desc {
+            font-size: 0.92rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .action-meta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .action-meta span {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .action-meta .assignee {
+            color: var(--accent-hover);
+        }
+
+        .action-meta .deadline {
+            color: var(--warning);
+        }
+
+        .usage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 0.75rem;
+        }
+
+        .usage-stat {
+            background: var(--bg-card);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 1rem;
+            text-align: center;
+        }
+
+        .usage-stat .stat-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            color: var(--accent-hover);
+        }
+
+        .usage-stat .stat-label {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-top: 0.25rem;
+        }
+
+        .empty-state {
+            color: var(--text-muted);
+            font-style: italic;
+            font-size: 0.88rem;
+        }
+
+        @media (max-width: 640px) {
+            main {
+                padding: 1.5rem 1rem;
+            }
+
+            .card {
+                padding: 1.25rem;
+            }
+
+            .moments-table, .moments-table thead, .moments-table tbody,
+            .moments-table th, .moments-table td, .moments-table tr {
+                display: block;
+            }
+
+            .moments-table thead {
+                display: none;
+            }
+
+            .moments-table tr {
+                background: var(--bg-card);
+                border-radius: var(--radius-sm);
+                padding: 0.75rem 1rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .moments-table td {
+                padding: 0.15rem 0;
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">&#9654;</div>
+        <h1>Отчёт анализа видео</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <video id="player" controls preload="metadata" src="{{ video_data_uri }}">
+                Ваш браузер не поддерживает воспроизведение видео.
+            </video>
+
+            <div class="result-header">
+                <h2>{{ analysis.title }}</h2>
+                {% if analysis.duration_estimate %}
+                <div class="duration">Длительность: {{ analysis.duration_estimate }}</div>
+                {% endif %}
+            </div>
+
+            <div class="section">
+                <div class="section-title">Краткое содержание</div>
+                <p class="summary-text">{{ analysis.summary }}</p>
+            </div>
+
+            {% if analysis.key_points %}
+            <div class="section">
+                <div class="section-title">Ключевые моменты</div>
+                <ul class="key-points">
+                    {% for point in analysis.key_points %}
+                    <li>
+                        <div class="kp-body">
+                            {% if point.timestamp %}<button type="button" class="ts-link" data-ts="{{ point.timestamp }}">{{ point.timestamp }}</button> {% endif %}{{ point.text }}
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            {% if analysis.speaker_moments %}
+            <div class="section">
+                <div class="section-title">Моменты спикеров</div>
+                <table class="moments-table">
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Спикер</th>
+                            <th>Описание</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for moment in analysis.speaker_moments %}
+                        <tr>
+                            <td class="timestamp"><button type="button" class="ts-link" data-ts="{{ moment.timestamp }}">{{ moment.timestamp }}</button></td>
+                            <td class="speaker">{{ moment.speaker }}</td>
+                            <td class="text">{{ moment.text }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% endif %}
+
+            {% if analysis.action_items %}
+            <div class="section">
+                <div class="section-title">Действия (Action Items)</div>
+                <div class="action-list">
+                    {% for item in analysis.action_items %}
+                    <div class="action-item">
+                        <div class="action-desc">{{ item.description }}</div>
+                        <div class="action-meta">
+                            {% if item.timestamp %}
+                            <span class="ts"><button type="button" class="ts-link" data-ts="{{ item.timestamp }}">{{ item.timestamp }}</button></span>
+                            {% endif %}
+                            {% if item.assignee %}
+                            <span class="assignee">&#9654; {{ item.assignee }}</span>
+                            {% endif %}
+                            {% if item.deadline %}
+                            <span class="deadline">&#128197; {{ item.deadline }}</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if usage %}
+            <div class="section">
+                <div class="section-title">Использование и стоимость</div>
+                <div class="usage-grid">
+                    <div class="usage-stat">
+                        <div class="stat-value">{{ "{:,}".format(usage.prompt_tokens) }}</div>
+                        <div class="stat-label">Токенов в запросе</div>
+                    </div>
+                    <div class="usage-stat">
+                        <div class="stat-value">{{ "{:,}".format(usage.completion_tokens) }}</div>
+                        <div class="stat-label">Токенов в ответе</div>
+                    </div>
+                    <div class="usage-stat">
+                        <div class="stat-value">{{ "{:,}".format(usage.total_tokens) }}</div>
+                        <div class="stat-label">Всего токенов</div>
+                    </div>
+                    {% if usage.cost_usd is not none %}
+                    <div class="usage-stat">
+                        <div class="stat-value">${{ "%.6f"|format(usage.cost_usd) }}</div>
+                        <div class="stat-label">Общая стоимость</div>
+                    </div>
+                    {% endif %}
+                    {% if usage.tokens_per_minute is not none %}
+                    <div class="usage-stat">
+                        <div class="stat-value">{{ "{:,.0f}".format(usage.tokens_per_minute) }}</div>
+                        <div class="stat-label">Токенов / мин</div>
+                    </div>
+                    {% endif %}
+                    {% if usage.cost_per_minute_usd is not none %}
+                    <div class="usage-stat">
+                        <div class="stat-value">${{ "%.6f"|format(usage.cost_per_minute_usd) }}</div>
+                        <div class="stat-label">Стоимость / мин</div>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </main>
+
+    <footer>
+        Отчёт создан сервисом Video Transcript Summary &mdash; работает офлайн
+    </footer>
+
+    <script>
+        (function () {
+            function parseTs(s) {
+                if (s === undefined || s === null) return 0;
+                var str = String(s);
+                var parts = str.split(':').map(Number);
+                if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+                if (parts.length === 2) return parts[0] * 60 + parts[1];
+                return Number(str) || 0;
+            }
+
+            var player = document.getElementById('player');
+            document.querySelectorAll('.ts-link').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    if (!player) return;
+                    var secs = parseTs(btn.dataset.ts);
+                    if (Number.isFinite(secs)) {
+                        player.currentTime = secs;
+                        var playPromise = player.play();
+                        if (playPromise && typeof playPromise.catch === 'function') {
+                            playPromise.catch(function () { /* autoplay blocked — ignore */ });
+                        }
+                    }
+                    player.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

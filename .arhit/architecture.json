@@ -1,0 +1,613 @@
+{
+  "root": "/Users/igorgerasimov/claudeWorkspace/transcript_video_service",
+  "generatedAt": "2026-04-14T15:49:03.594Z",
+  "nodes": [
+    {
+      "id": "app/__init__.py",
+      "name": "__init__.py",
+      "type": "file",
+      "path": "app/__init__.py",
+      "exports": [],
+      "children": [
+        {
+          "id": "app/__init__.py:__version__",
+          "name": "__version__",
+          "type": "variable",
+          "path": "app/__init__.py",
+          "line": 3,
+          "exports": []
+        }
+      ]
+    },
+    {
+      "id": "app/analyzer.py",
+      "name": "analyzer.py",
+      "type": "file",
+      "path": "app/analyzer.py",
+      "exports": [
+        "AnalysisError",
+        "FileTooLargeError",
+        "APIError",
+        "ProgressCallback"
+      ],
+      "children": [
+        {
+          "id": "app/analyzer.py:AnalysisError",
+          "name": "AnalysisError",
+          "type": "class",
+          "path": "app/analyzer.py",
+          "line": 26,
+          "exports": [
+            "AnalysisError"
+          ]
+        },
+        {
+          "id": "app/analyzer.py:FileTooLargeError",
+          "name": "FileTooLargeError",
+          "type": "class",
+          "path": "app/analyzer.py",
+          "line": 30,
+          "exports": [
+            "FileTooLargeError"
+          ]
+        },
+        {
+          "id": "app/analyzer.py:APIError",
+          "name": "APIError",
+          "type": "class",
+          "path": "app/analyzer.py",
+          "line": 34,
+          "exports": [
+            "APIError"
+          ]
+        },
+        {
+          "id": "app/analyzer.py:ProgressCallback",
+          "name": "ProgressCallback",
+          "type": "variable",
+          "path": "app/analyzer.py",
+          "line": 38,
+          "exports": [
+            "ProgressCallback"
+          ]
+        },
+        {
+          "id": "app/analyzer.py:_noop_progress",
+          "name": "_noop_progress",
+          "type": "function",
+          "path": "app/analyzer.py",
+          "line": 41,
+          "exports": []
+        },
+        {
+          "id": "app/analyzer.py:_format_seconds",
+          "name": "_format_seconds",
+          "type": "function",
+          "path": "app/analyzer.py",
+          "line": 45,
+          "exports": []
+        },
+        {
+          "id": "app/analyzer.py:_parse_time_to_seconds",
+          "name": "_parse_time_to_seconds",
+          "type": "function",
+          "path": "app/analyzer.py",
+          "line": 53,
+          "exports": []
+        },
+        {
+          "id": "app/analyzer.py:_get_mime_type",
+          "name": "_get_mime_type",
+          "type": "function",
+          "path": "app/analyzer.py",
+          "line": 64,
+          "exports": []
+        },
+        {
+          "id": "app/analyzer.py:_extract_json",
+          "name": "_extract_json",
+          "type": "function",
+          "path": "app/analyzer.py",
+          "line": 82,
+          "exports": []
+        },
+        {
+          "id": "app/analyzer.py:_MAX_CHUNK_MB",
+          "name": "_MAX_CHUNK_MB",
+          "type": "variable",
+          "path": "app/analyzer.py",
+          "line": 181,
+          "exports": []
+        },
+        {
+          "id": "app/analyzer.py:_calc_usage",
+          "name": "_calc_usage",
+          "type": "function",
+          "path": "app/analyzer.py",
+          "line": 446,
+          "exports": []
+        }
+      ]
+    },
+    {
+      "id": "app/api/__init__.py",
+      "name": "__init__.py",
+      "type": "file",
+      "path": "app/api/__init__.py",
+      "exports": [],
+      "children": []
+    },
+    {
+      "id": "app/api/routes.py",
+      "name": "routes.py",
+      "type": "file",
+      "path": "app/api/routes.py",
+      "exports": [
+        "router",
+        "ALLOWED_EXTENSIONS"
+      ],
+      "children": [
+        {
+          "id": "app/api/routes.py:router",
+          "name": "router",
+          "type": "variable",
+          "path": "app/api/routes.py",
+          "line": 12,
+          "exports": [
+            "router"
+          ]
+        },
+        {
+          "id": "app/api/routes.py:ALLOWED_EXTENSIONS",
+          "name": "ALLOWED_EXTENSIONS",
+          "type": "variable",
+          "path": "app/api/routes.py",
+          "line": 14,
+          "exports": [
+            "ALLOWED_EXTENSIONS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/cli/__init__.py",
+      "name": "__init__.py",
+      "type": "file",
+      "path": "app/cli/__init__.py",
+      "exports": [],
+      "children": []
+    },
+    {
+      "id": "app/cli/commands.py",
+      "name": "commands.py",
+      "type": "file",
+      "path": "app/cli/commands.py",
+      "exports": [
+        "app",
+        "console",
+        "error_console",
+        "SUPPORTED_EXTENSIONS",
+        "analyze"
+      ],
+      "children": [
+        {
+          "id": "app/cli/commands.py:app",
+          "name": "app",
+          "type": "variable",
+          "path": "app/cli/commands.py",
+          "line": 22,
+          "exports": [
+            "app"
+          ]
+        },
+        {
+          "id": "app/cli/commands.py:console",
+          "name": "console",
+          "type": "variable",
+          "path": "app/cli/commands.py",
+          "line": 28,
+          "exports": [
+            "console"
+          ]
+        },
+        {
+          "id": "app/cli/commands.py:error_console",
+          "name": "error_console",
+          "type": "variable",
+          "path": "app/cli/commands.py",
+          "line": 29,
+          "exports": [
+            "error_console"
+          ]
+        },
+        {
+          "id": "app/cli/commands.py:SUPPORTED_EXTENSIONS",
+          "name": "SUPPORTED_EXTENSIONS",
+          "type": "variable",
+          "path": "app/cli/commands.py",
+          "line": 31,
+          "exports": [
+            "SUPPORTED_EXTENSIONS"
+          ]
+        },
+        {
+          "id": "app/cli/commands.py:_render_analysis",
+          "name": "_render_analysis",
+          "type": "function",
+          "path": "app/cli/commands.py",
+          "line": 34,
+          "exports": []
+        },
+        {
+          "id": "app/cli/commands.py:_render_usage",
+          "name": "_render_usage",
+          "type": "function",
+          "path": "app/cli/commands.py",
+          "line": 84,
+          "exports": []
+        },
+        {
+          "id": "app/cli/commands.py:analyze",
+          "name": "analyze",
+          "type": "function",
+          "path": "app/cli/commands.py",
+          "line": 112,
+          "exports": [
+            "analyze"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/config.py",
+      "name": "config.py",
+      "type": "file",
+      "path": "app/config.py",
+      "exports": [
+        "Settings",
+        "get_settings"
+      ],
+      "children": [
+        {
+          "id": "app/config.py:Settings",
+          "name": "Settings",
+          "type": "class",
+          "path": "app/config.py",
+          "line": 8,
+          "exports": [
+            "Settings"
+          ]
+        },
+        {
+          "id": "app/config.py:get_settings",
+          "name": "get_settings",
+          "type": "function",
+          "path": "app/config.py",
+          "line": 27,
+          "exports": [
+            "get_settings"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/main.py",
+      "name": "main.py",
+      "type": "file",
+      "path": "app/main.py",
+      "exports": [
+        "app",
+        "templates"
+      ],
+      "children": [
+        {
+          "id": "app/main.py:app",
+          "name": "app",
+          "type": "variable",
+          "path": "app/main.py",
+          "line": 10,
+          "exports": [
+            "app"
+          ]
+        },
+        {
+          "id": "app/main.py:templates",
+          "name": "templates",
+          "type": "variable",
+          "path": "app/main.py",
+          "line": 26,
+          "exports": [
+            "templates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/models.py",
+      "name": "models.py",
+      "type": "file",
+      "path": "app/models.py",
+      "exports": [
+        "KeyPoint",
+        "SpeakerMoment",
+        "ActionItem",
+        "VideoAnalysis",
+        "ChunkInfo",
+        "UsageStats",
+        "AnalysisResult"
+      ],
+      "children": [
+        {
+          "id": "app/models.py:KeyPoint",
+          "name": "KeyPoint",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 6,
+          "exports": [
+            "KeyPoint"
+          ]
+        },
+        {
+          "id": "app/models.py:SpeakerMoment",
+          "name": "SpeakerMoment",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 34,
+          "exports": [
+            "SpeakerMoment"
+          ]
+        },
+        {
+          "id": "app/models.py:ActionItem",
+          "name": "ActionItem",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 54,
+          "exports": [
+            "ActionItem"
+          ]
+        },
+        {
+          "id": "app/models.py:VideoAnalysis",
+          "name": "VideoAnalysis",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 82,
+          "exports": [
+            "VideoAnalysis"
+          ]
+        },
+        {
+          "id": "app/models.py:ChunkInfo",
+          "name": "ChunkInfo",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 163,
+          "exports": [
+            "ChunkInfo"
+          ]
+        },
+        {
+          "id": "app/models.py:UsageStats",
+          "name": "UsageStats",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 171,
+          "exports": [
+            "UsageStats"
+          ]
+        },
+        {
+          "id": "app/models.py:AnalysisResult",
+          "name": "AnalysisResult",
+          "type": "class",
+          "path": "app/models.py",
+          "line": 186,
+          "exports": [
+            "AnalysisResult"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/prompts.py",
+      "name": "prompts.py",
+      "type": "file",
+      "path": "app/prompts.py",
+      "exports": [
+        "SYSTEM_PROMPT",
+        "USER_PROMPT",
+        "CHUNK_USER_PROMPT",
+        "MERGE_SYSTEM_PROMPT",
+        "MERGE_USER_PROMPT"
+      ],
+      "children": [
+        {
+          "id": "app/prompts.py:SYSTEM_PROMPT",
+          "name": "SYSTEM_PROMPT",
+          "type": "variable",
+          "path": "app/prompts.py",
+          "line": 3,
+          "exports": [
+            "SYSTEM_PROMPT"
+          ]
+        },
+        {
+          "id": "app/prompts.py:USER_PROMPT",
+          "name": "USER_PROMPT",
+          "type": "variable",
+          "path": "app/prompts.py",
+          "line": 52,
+          "exports": [
+            "USER_PROMPT"
+          ]
+        },
+        {
+          "id": "app/prompts.py:CHUNK_USER_PROMPT",
+          "name": "CHUNK_USER_PROMPT",
+          "type": "variable",
+          "path": "app/prompts.py",
+          "line": 59,
+          "exports": [
+            "CHUNK_USER_PROMPT"
+          ]
+        },
+        {
+          "id": "app/prompts.py:MERGE_SYSTEM_PROMPT",
+          "name": "MERGE_SYSTEM_PROMPT",
+          "type": "variable",
+          "path": "app/prompts.py",
+          "line": 70,
+          "exports": [
+            "MERGE_SYSTEM_PROMPT"
+          ]
+        },
+        {
+          "id": "app/prompts.py:MERGE_USER_PROMPT",
+          "name": "MERGE_USER_PROMPT",
+          "type": "variable",
+          "path": "app/prompts.py",
+          "line": 114,
+          "exports": [
+            "MERGE_USER_PROMPT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/storage.py",
+      "name": "storage.py",
+      "type": "file",
+      "path": "app/storage.py",
+      "exports": [
+        "VIDEO_DIR",
+        "save_video",
+        "get_video_path",
+        "save_analysis",
+        "load_analysis",
+        "cleanup_old"
+      ],
+      "children": [
+        {
+          "id": "app/storage.py:VIDEO_DIR",
+          "name": "VIDEO_DIR",
+          "type": "variable",
+          "path": "app/storage.py",
+          "line": 20,
+          "exports": [
+            "VIDEO_DIR"
+          ]
+        },
+        {
+          "id": "app/storage.py:save_video",
+          "name": "save_video",
+          "type": "function",
+          "path": "app/storage.py",
+          "line": 23,
+          "exports": [
+            "save_video"
+          ]
+        },
+        {
+          "id": "app/storage.py:get_video_path",
+          "name": "get_video_path",
+          "type": "function",
+          "path": "app/storage.py",
+          "line": 52,
+          "exports": [
+            "get_video_path"
+          ]
+        },
+        {
+          "id": "app/storage.py:_analysis_path",
+          "name": "_analysis_path",
+          "type": "function",
+          "path": "app/storage.py",
+          "line": 69,
+          "exports": []
+        },
+        {
+          "id": "app/storage.py:save_analysis",
+          "name": "save_analysis",
+          "type": "function",
+          "path": "app/storage.py",
+          "line": 74,
+          "exports": [
+            "save_analysis"
+          ]
+        },
+        {
+          "id": "app/storage.py:load_analysis",
+          "name": "load_analysis",
+          "type": "function",
+          "path": "app/storage.py",
+          "line": 89,
+          "exports": [
+            "load_analysis"
+          ]
+        },
+        {
+          "id": "app/storage.py:cleanup_old",
+          "name": "cleanup_old",
+          "type": "function",
+          "path": "app/storage.py",
+          "line": 101,
+          "exports": [
+            "cleanup_old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app/web/__init__.py",
+      "name": "__init__.py",
+      "type": "file",
+      "path": "app/web/__init__.py",
+      "exports": [],
+      "children": []
+    },
+    {
+      "id": "app/web/routes.py",
+      "name": "routes.py",
+      "type": "file",
+      "path": "app/web/routes.py",
+      "exports": [
+        "router",
+        "templates",
+        "ALLOWED_EXTENSIONS"
+      ],
+      "children": [
+        {
+          "id": "app/web/routes.py:router",
+          "name": "router",
+          "type": "variable",
+          "path": "app/web/routes.py",
+          "line": 23,
+          "exports": [
+            "router"
+          ]
+        },
+        {
+          "id": "app/web/routes.py:templates",
+          "name": "templates",
+          "type": "variable",
+          "path": "app/web/routes.py",
+          "line": 25,
+          "exports": [
+            "templates"
+          ]
+        },
+        {
+          "id": "app/web/routes.py:ALLOWED_EXTENSIONS",
+          "name": "ALLOWED_EXTENSIONS",
+          "type": "variable",
+          "path": "app/web/routes.py",
+          "line": 27,
+          "exports": [
+            "ALLOWED_EXTENSIONS"
+          ]
+        }
+      ]
+    }
+  ]
+}

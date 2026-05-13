@@ -1,0 +1,3 @@
+# app/analyzer.py
+
+Модуль анализа видео через OpenRouter LLM. Содержит функции для обрезки (_trim_video), сжатия (_compress_video, целевой размер через _MAX_CHUNK_MB=10MB), разбивки на чанки (_split_video), парсинга JSON из ответа LLM (_extract_json), вызова API (_call_openrouter — отправляет payload с model/response_format/max_tokens/messages и проверяет finish_reason=length чтобы явно сообщить о срезе по лимиту токенов), анализа одиночного файла (_analyze_single), объединения результатов чанков (_merge_analyses) и подсчёта usage (_calc_usage). Главная точка входа — analyze_video: trim -> duration -> batch-or-single -> merge. Исключения: AnalysisError, FileTooLargeError, APIError.

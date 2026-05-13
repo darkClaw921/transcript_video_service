@@ -1,0 +1,49 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Linting
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+.claude
+CLAUDE.md
+TODO.md
+.beads
+*.webm
+*.mp4
+*.png
+Снимок*.png 
+meet-calendar.webm.analysis.html

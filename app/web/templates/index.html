@@ -1,0 +1,428 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Video — Video Transcript Summary{% endblock %}
+
+{% block head %}
+<style>
+    .upload-area {
+        border: 2px dashed var(--text-muted);
+        border-radius: var(--radius);
+        padding: 3rem 2rem;
+        text-align: center;
+        cursor: pointer;
+        transition: all var(--transition);
+        position: relative;
+    }
+
+    .upload-area:hover,
+    .upload-area.dragover {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+    }
+
+    .upload-area .icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        opacity: 0.7;
+    }
+
+    .upload-area h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+
+    .upload-area p {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .upload-area input[type="file"] {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+    .file-info {
+        display: none;
+        background: var(--bg-card);
+        border-radius: var(--radius-sm);
+        padding: 1rem 1.25rem;
+        margin-top: 1.25rem;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .file-info.visible {
+        display: flex;
+    }
+
+    .file-info .file-icon {
+        font-size: 1.5rem;
+        flex-shrink: 0;
+    }
+
+    .file-info .file-details {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .file-info .file-name {
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .file-info .file-size {
+        color: var(--text-secondary);
+        font-size: 0.82rem;
+    }
+
+    .file-info .remove-btn {
+        background: none;
+        border: none;
+        color: var(--text-muted);
+        cursor: pointer;
+        font-size: 1.2rem;
+        padding: 0.25rem;
+        transition: color var(--transition);
+    }
+
+    .file-info .remove-btn:hover {
+        color: var(--danger);
+    }
+
+    .submit-section {
+        margin-top: 1.5rem;
+        display: flex;
+        justify-content: center;
+    }
+
+    .btn-submit {
+        min-width: 200px;
+        padding: 0.85rem 2rem;
+        font-size: 1rem;
+    }
+
+    .spinner {
+        display: none;
+        width: 18px;
+        height: 18px;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        border-top-color: #fff;
+        border-radius: 50%;
+        animation: spin 0.7s linear infinite;
+    }
+
+    .btn-submit.loading .spinner {
+        display: inline-block;
+    }
+
+    .btn-submit.loading .btn-text {
+        display: none;
+    }
+
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+
+    .time-range {
+        margin-top: 1.5rem;
+        padding: 1.25rem;
+        background: var(--bg-card);
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border);
+    }
+
+    .time-range-header {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+    }
+
+    .time-range-header label {
+        font-weight: 500;
+        font-size: 0.95rem;
+    }
+
+    .time-range-toggle {
+        position: relative;
+        width: 40px;
+        height: 22px;
+        background: var(--text-muted);
+        border-radius: 11px;
+        cursor: pointer;
+        transition: background var(--transition);
+        flex-shrink: 0;
+    }
+
+    .time-range-toggle.active {
+        background: var(--accent);
+    }
+
+    .time-range-toggle::after {
+        content: '';
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 16px;
+        height: 16px;
+        background: #fff;
+        border-radius: 50%;
+        transition: transform var(--transition);
+    }
+
+    .time-range-toggle.active::after {
+        transform: translateX(18px);
+    }
+
+    .time-range-fields {
+        display: none;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .time-range-fields.visible {
+        display: flex;
+    }
+
+    .time-field {
+        flex: 1;
+    }
+
+    .time-field label {
+        display: block;
+        font-size: 0.82rem;
+        color: var(--text-secondary);
+        margin-bottom: 0.35rem;
+    }
+
+    .time-field input {
+        width: 100%;
+        padding: 0.6rem 0.75rem;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        color: var(--text);
+        font-size: 0.9rem;
+        font-family: monospace;
+        outline: none;
+        transition: border-color var(--transition);
+    }
+
+    .time-field input:focus {
+        border-color: var(--accent);
+    }
+
+    .time-field input::placeholder {
+        color: var(--text-muted);
+    }
+
+    .time-range-hint {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        margin-top: 0.5rem;
+    }
+
+    .time-separator {
+        font-size: 1.2rem;
+        color: var(--text-muted);
+        padding-top: 1.2rem;
+    }
+
+    .validation-error {
+        color: #fca5a5;
+        font-size: 0.85rem;
+        margin-top: 0.75rem;
+        display: none;
+    }
+
+    .validation-error.visible {
+        display: block;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <form id="uploadForm" action="/analyze" method="POST" enctype="multipart/form-data">
+        <div class="upload-area" id="dropZone">
+            <div class="icon">&#128249;</div>
+            <h2>Upload a video for analysis</h2>
+            <p>Drag and drop your file here, or click to browse</p>
+            <span class="btn btn-secondary" style="pointer-events: none;">Choose File</span>
+            <input type="file" name="file" id="fileInput" accept=".mp4,.webm,video/mp4,video/webm" />
+        </div>
+
+        <div class="file-info" id="fileInfo">
+            <span class="file-icon">&#127910;</span>
+            <div class="file-details">
+                <div class="file-name" id="fileName"></div>
+                <div class="file-size" id="fileSize"></div>
+            </div>
+            <button type="button" class="remove-btn" id="removeFile" title="Remove file">&times;</button>
+        </div>
+
+        <div class="time-range">
+            <div class="time-range-header">
+                <div class="time-range-toggle" id="timeToggle"></div>
+                <label>Analyze specific segment</label>
+            </div>
+            <div class="time-range-fields" id="timeFields">
+                <div class="time-field">
+                    <label for="startTime">Start</label>
+                    <input type="text" name="start_time" id="startTime" placeholder="00:00:00">
+                </div>
+                <span class="time-separator">&mdash;</span>
+                <div class="time-field">
+                    <label for="endTime">End</label>
+                    <input type="text" name="end_time" id="endTime" placeholder="00:05:00">
+                </div>
+            </div>
+            <div class="time-range-fields visible" id="timeHint" style="display:none;">
+                <div class="time-range-hint">Format: HH:MM:SS (e.g. 00:01:30) or seconds (e.g. 90)</div>
+            </div>
+        </div>
+
+        <div class="validation-error" id="validationError"></div>
+
+        <div class="submit-section">
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn" disabled>
+                <span class="btn-text">Analyze Video</span>
+                <span class="spinner"></span>
+            </button>
+        </div>
+    </form>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function() {
+    const dropZone = document.getElementById('dropZone');
+    const fileInput = document.getElementById('fileInput');
+    const fileInfo = document.getElementById('fileInfo');
+    const fileName = document.getElementById('fileName');
+    const fileSize = document.getElementById('fileSize');
+    const removeBtn = document.getElementById('removeFile');
+    const submitBtn = document.getElementById('submitBtn');
+    const form = document.getElementById('uploadForm');
+    const validationError = document.getElementById('validationError');
+
+    const ALLOWED_TYPES = ['video/mp4', 'video/webm'];
+    const ALLOWED_EXTS = ['.mp4', '.webm'];
+
+    function formatSize(bytes) {
+        if (bytes < 1024) return bytes + ' B';
+        if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+        return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+    }
+
+    function getExtension(name) {
+        const idx = name.lastIndexOf('.');
+        return idx >= 0 ? name.substring(idx).toLowerCase() : '';
+    }
+
+    function showError(msg) {
+        validationError.textContent = msg;
+        validationError.classList.add('visible');
+    }
+
+    function clearError() {
+        validationError.classList.remove('visible');
+    }
+
+    function validateFile(file) {
+        clearError();
+        const ext = getExtension(file.name);
+        if (!ALLOWED_EXTS.includes(ext) && !ALLOWED_TYPES.includes(file.type)) {
+            showError('Unsupported format. Please upload an MP4 or WebM file.');
+            return false;
+        }
+        return true;
+    }
+
+    function handleFile(file) {
+        if (!file) return;
+        if (!validateFile(file)) {
+            fileInput.value = '';
+            fileInfo.classList.remove('visible');
+            submitBtn.disabled = true;
+            return;
+        }
+        fileName.textContent = file.name;
+        fileSize.textContent = formatSize(file.size);
+        fileInfo.classList.add('visible');
+        submitBtn.disabled = false;
+    }
+
+    fileInput.addEventListener('change', function() {
+        handleFile(this.files[0]);
+    });
+
+    removeBtn.addEventListener('click', function() {
+        fileInput.value = '';
+        fileInfo.classList.remove('visible');
+        submitBtn.disabled = true;
+        clearError();
+    });
+
+    // Drag and drop
+    ['dragenter', 'dragover'].forEach(function(evt) {
+        dropZone.addEventListener(evt, function(e) {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+    });
+
+    ['dragleave', 'drop'].forEach(function(evt) {
+        dropZone.addEventListener(evt, function(e) {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+        });
+    });
+
+    dropZone.addEventListener('drop', function(e) {
+        var files = e.dataTransfer.files;
+        if (files.length > 0) {
+            fileInput.files = files;
+            handleFile(files[0]);
+        }
+    });
+
+    // Time range toggle
+    var timeToggle = document.getElementById('timeToggle');
+    var timeFields = document.getElementById('timeFields');
+    var timeHint = document.getElementById('timeHint');
+    var startTime = document.getElementById('startTime');
+    var endTime = document.getElementById('endTime');
+
+    timeToggle.addEventListener('click', function() {
+        var active = timeToggle.classList.toggle('active');
+        if (active) {
+            timeFields.classList.add('visible');
+            timeHint.style.display = '';
+        } else {
+            timeFields.classList.remove('visible');
+            timeHint.style.display = 'none';
+            startTime.value = '';
+            endTime.value = '';
+        }
+    });
+
+    // Submit with loading state
+    form.addEventListener('submit', function(e) {
+        if (submitBtn.disabled) {
+            e.preventDefault();
+            return;
+        }
+        submitBtn.disabled = true;
+        submitBtn.classList.add('loading');
+    });
+})();
+</script>
+{% endblock %}
